@@ -40,4 +40,5 @@ If native ChatGPT Tasks are not available, the prompt will create a manual remin
 
 ## Credits
 
-Prompt structure by amirhossein693@gmail.com
+Prompt structure by [@amirhossein693](https://github.com/amirhossein693)
+X: [@amirhossein693](https://x.com/amirhossein693)
